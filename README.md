@@ -5,7 +5,7 @@
 + have not used and hate: C++, rust, C#, ObjC, kotlin, Go, Pascal
 + driver editor: GUI - GNU Emacs (doomemacs;vi bindings through evil); TUI - vi
 + driver os: Guix System
-+ does things the guix way: no
++ does things the guix way: +no+ partially (my channel https://codeberg.org/Hermanhel/hermanhel-guix-channel)
 + driver machine: MacBookPro 16,1
 + driver machine works: no
 + driver licence: not anymore

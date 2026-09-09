@@ -12,6 +12,8 @@
 + package manager other than guix is: evil
 + guix is: good
 + Common Lisp base packages: iterate, fset, trivia, arrow-macro
++ pull request: no
++ patch/snippet in issue tracker: yes
 + Common Lisp impl: sbcl
 + reader macros: no
 + literate programming: yes
